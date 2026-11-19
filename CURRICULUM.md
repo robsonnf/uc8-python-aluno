@@ -28,6 +28,7 @@ Retomada usa perguntas sem consulta. A01 diagnostica conhecimentos anteriores.
 | A18 | Revisão, testes e README |
 | A19 | Academia e demonstrações individuais |
 | A20 | Relacionamentos, recuperação e encerramento |
+| A21 Extra | [Carrinho de vendas com PySide6](lessons/0021-pyside6-carrinho.html) · encontro complementar de 3 horas |
 
 Encerramento da UC8. Na A18 você valida a versão candidata. Na A19 demonstra essa versão e verifica uma cópia dos dados. Na A20 revalida uma pendência e entrega a versão final.
 
