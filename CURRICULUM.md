@@ -35,3 +35,12 @@ Encerramento da UC8. Na A18 você valida a versão candidata. Na A19 demonstra e
 Projeto integrador: sorveteria com menu, navegação, CRUD de produtos e clientes, listagem, SQLite, carrinho, quantidades, totais, pagamento, validações, relatório CSV, README e testes.
 Login, dashboard, estoque detalhado, PDF e empacotamento entram como aprofundamentos após o núcleo.
 Cada estudante conserva seus arquivos e registra testes, dúvidas e correções. Feedback e recuperação acompanham o percurso.
+
+
+## Autoria e licenças
+
+Copyright © 2026 Robson Nogueira Furtado.
+
+Códigos: **MIT**. Textos e material didático, incluindo roteiros docentes: **CC BY-NC-SA 4.0**. Preserve os créditos; indique alterações nos textos e compartilhe suas adaptações sob a mesma licença, para uso não comercial. Os códigos seguem as permissões próprias da MIT.
+
+Consulte o [escopo das licenças](LICENSE.md), a [MIT integral](LICENSES/MIT.txt) e a [CC BY-NC-SA 4.0 integral](LICENSES/CC-BY-NC-SA-4.0.txt). Materiais de terceiros conservam suas atribuições e condições de uso.

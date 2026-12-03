@@ -4,5 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node scripts/servir.mjs"
-  }
+  },
+  "author": "Robson Nogueira Furtado",
+  "license": "SEE LICENSE IN LICENSE.md"
 }

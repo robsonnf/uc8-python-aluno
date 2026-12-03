@@ -259,3 +259,12 @@ Para pedir ajuda, informe a aula, o arquivo ou botão, a ação realizada, a men
 - [ ] Registrei uma correção e o que ainda precisa de teste.
 - [ ] Baixei os arquivos, exportei os registros e conferi os downloads.
 - [ ] Fiz o envio manual pelo canal combinado e preservei uma cópia local.
+
+
+## Autoria e licenças
+
+Copyright © 2026 Robson Nogueira Furtado.
+
+Códigos: **MIT**. Textos e material didático, incluindo roteiros docentes: **CC BY-NC-SA 4.0**. Preserve os créditos; indique alterações nos textos e compartilhe suas adaptações sob a mesma licença, para uso não comercial. Os códigos seguem as permissões próprias da MIT.
+
+Consulte o [escopo das licenças](LICENSE.md), a [MIT integral](LICENSES/MIT.txt) e a [CC BY-NC-SA 4.0 integral](LICENSES/CC-BY-NC-SA-4.0.txt). Materiais de terceiros conservam suas atribuições e condições de uso.
